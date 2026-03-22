@@ -1,0 +1,90 @@
+# ── Build output ──────────────────────────────────────────────────────────────
+bin/
+obj/
+out/
+publish/
+
+# ── .NET / MSBuild ────────────────────────────────────────────────────────────
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncrunchsolution
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ── Rider / JetBrains ─────────────────────────────────────────────────────────
+.idea/
+*.sln.iml
+
+# ── Visual Studio ─────────────────────────────────────────────────────────────
+.vs/
+*.rsuser
+*.vsp
+*.vspx
+*.sap
+TestResults/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ── VS Code ───────────────────────────────────────────────────────────────────
+# Keep .vscode/launch.json, tasks.json, extensions.json in source control
+# but ignore any personal/local overrides
+.vscode/*.log
+
+# ── Secrets & API keys ────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.env
+appsettings.Local.json
+appsettings.Development.json
+secrets.json
+local.settings.json
+
+# ── NuGet ─────────────────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+.nuget/
+nuget.config.local
+packages/
+!**/packages/build/
+
+# ── Test results ──────────────────────────────────────────────────────────────
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Temp files ────────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.swp
+*~
